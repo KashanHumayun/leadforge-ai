@@ -1,0 +1,16 @@
+Sender Profile:
+Name: {{SENDER_NAME}}
+Company: {{SENDER_COMPANY}}
+Role: {{SENDER_ROLE}}
+Website: {{SENDER_WEBSITE}}
+
+Prospect:
+Company: {{COMPANY_NAME}}
+Website: {{COMPANY_URL}}
+Contact name: {{CONTACT_NAME}}
+Role: {{ROLE_TITLE}}
+
+Personalization notes:
+{{NOTES}}
+
+Write a short, professional email. Ask for a 15-minute call. Use a respectful EU/Germany tone. NO placeholders. NO brackets.
