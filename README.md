@@ -314,21 +314,6 @@ This is an active MVP. Contributions welcome!
 
 ---
 
-## 🎯 For Triathlon Demo
 
-**What to show:**
-1. Run `npm run demo` → watch live logs
-2. Check the generated JSON → clean, no placeholders
-3. Point out sender name (real: "Kashan Humayun")
-4. Show quality gate in action (retry logs if detected)
-5. Switch `.env` files to show model switching (OpenAI ↔ Ollama)
-
-**Key talking points:**
-- ✅ Works with free local models (no API costs)
-- ✅ Works with cloud LLMs (better quality, paid)
-- ✅ Production-ready quality gates (no garbage output)
-- ✅ EU/Germany optimized tone
-- ✅ Real sender identity (not guessed)
-- ✅ Extensible architecture (easy to add data sources, new models, etc.)
 
 ---
